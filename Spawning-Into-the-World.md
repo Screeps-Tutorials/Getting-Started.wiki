@@ -4,4 +4,4 @@ So, you've started on your bot and tested it on a private server. If you're read
 
 There are two main reasons you want to start on MMO as soon as soon as your code can upgrade. First, you want to build up GCL, allowing you to claim more rooms in the future. This is definitely important, but the second factor is what really matters: you want to stay motivated. Seeing your little ant colony working away on the main server, slowly getting better as you work on it - it's awesome. It'll flood your brain with ideas on things to improve, problems to solve, making you a better programmer and giving you a fun time.
 
-Now that you know why you're spawning in, let's start [Choosing a First Room]()
+Now that you know why you're spawning in, let's start [Choosing a First Room](https://github.com/Screeps-Tutorials/Getting-Started/wiki/Choosing-a-First-Room)
