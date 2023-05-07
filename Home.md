@@ -8,4 +8,4 @@ Immediately when you start the game you'll want to play the tutorial. Try every 
 
 Anyways, once you have the tutorial complete you'll want to choose a language. JavaScript is the default one, and it works alright. Instead of JS however, I recommend [Typescript](https://www.typescriptlang.org), a strongly typed language built on JS that transpiles to it cleanly, Besides JS, it is the best supported language by the community and developers. [Rust](https://www.rust-lang.org) is also a good option. From this point forward, I'll assume you're using Typescript, however, this guide should still provide lots of useful information no matter what language you're using.
 
-I recommend you check out the [Using Typescript]() section next, which will help you get set up to use the powerful language and tools the starter kit provides.
+I recommend you check out the [Using Typescript](https://github.com/Screeps-Tutorials/Getting-Started/wiki/Using-Typescript) section next, which will help you get set up to use the powerful language and tools the starter kit provides.
