@@ -15,21 +15,9 @@ To enhance our testing, there are various things we can change about our private
 
 The Docker version provides much more control, less bugs, no memory leak and much faster speed than the Steam version. It is strongly suggested to use this instead.
 
-1. Go to https://github.com/Jomik/screeps-server[Jomik's screeps server] and follow the readme instructions for https://github.com/Jomik/screeps-server#installation-recommended[installation], https://github.com/Jomik/screeps-server#usage[usage] and https://github.com/Jomik/screeps-server#customization[customization]
+1. Go to [Jomik's screeps server](https://github.com/Jomik/screeps-server) and follow the readme instructions for setting up and running the server. Alternatively, you can use the [Screeps Launcher](https://github.com/screepers/screeps-launcher), but it seems to have some issues. There is also the wonderful [Performance Server](https://github.com/screepers/Screeps-Performance-Server) that has automated testing with milestones - although it isn't ideal for manual testing.
 2. When the server is running, open the top-left navigator and select "Change Password". Then enter your desired password. Alternatively, run `setPassword('Username', 'YourDesiredPassword')` in the server command line
-3. Open `screeps.json` (from the repo directory) and set up the `pServer` section. If you don't have screeps.json, duplicate example.screeps.json and rename the clone to screeps.json
-```JSON
-"pServer": {
-    "email": "username",
-    "password": "password",
-    "protocol": "http",
-    "hostname": "127.0.0.1",
-    "port": 21025,
-    "path": "/",
-    "branch": "default",
-    "uglify": false
-}
-```
+3. Open your credentials file in your bot's repo and set up the `pserver` section with your password and username
 4. You can now run `npm run push-pserver` from the bot repo directory
 
 With your private server utilized for development, we can start looking at [Spawning Into the World]()
@@ -45,19 +33,7 @@ Please keep in mind the Steam version is slow, has many bugs, contains a memory 
 5. Run `npm install screepsmod-auth`
 6. In the `Screep Server` window, click `CLI` tab
 7. Type `setPassword('Username', 'YourDesiredPassword')`
-8. Open `screeps.json` (from the repo directory) and set up the `pServer` section. If you don't have screeps.json, duplicate example.screeps.json and rename the clone to screeps.json
-```JSON
-"pServer": {
-    "email": "username",
-    "password": "password",
-    "protocol": "http",
-    "hostname": "127.0.0.1",
-    "port": 21025,
-    "path": "/",
-    "branch": "default",
-    "uglify": false
-}
-```
+8. Open your credentials file in your bot's repo and set up the `pserver` section with your password and username
 9. You can now run `npm run push-pserver` from the bot repo directory
 10. Done :-)
 
