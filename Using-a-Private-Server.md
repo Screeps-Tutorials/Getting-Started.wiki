@@ -20,7 +20,7 @@ The Docker version provides much more control, less bugs, no memory leak and muc
 3. Open your credentials file in your bot's repo and set up the `pserver` section with your password and username
 4. You can now run `npm run push-pserver` from the bot repo directory
 
-With your private server utilized for development, we can start looking at [Spawning Into the World]()
+With your private server utilized for development, we can start looking at [Spawning Into the World](https://github.com/Screeps-Tutorials/Getting-Started/wiki/Spawning-Into-the-World)
 
 ## Steam Version (Windows)
 
@@ -37,4 +37,4 @@ Please keep in mind the Steam version is slow, has many bugs, contains a memory 
 9. You can now run `npm run push-pserver` from the bot repo directory
 10. Done :-)
 
-With your private server utilized for development, we can start looking at [Spawning Into the World]()
+With your private server utilized for development, we can start looking at [Spawning Into the World](https://github.com/Screeps-Tutorials/Getting-Started/wiki/Spawning-Into-the-World)
