@@ -8,3 +8,8 @@ There's also a great community in the typescript channel in the [Screeps Discord
 
 ## Setup
 
+First you should choose a starter it. It's recommended you try forking / cloning either [The International's](https://github.com/The-International-Screeps-Bot/screeps-starter) or [screeper's](https://github.com/screepers/screeps-typescript-starter). Both have pretty comprehensive setup guides that should help you have everything setup for development.
+
+From here, you can start programming your own bot. You should probably overwrite the template bot provided in the src folder, though make sure you utilize the ErrorMapper to conveniently source error stacks for debugging.
+
+Next, visit [Using Git]() to setup your bot's repository
