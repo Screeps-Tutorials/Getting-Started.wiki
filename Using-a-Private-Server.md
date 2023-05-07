@@ -24,7 +24,7 @@ With your private server utilized for development, we can start looking at [Spaw
 
 ## Steam Version (Windows)
 
-Please keep in mind the Steam version is slow, has many bugs, contains a memory leak that will slow the server to a crawl after a few hours, and is hard to customize. It is highly recommended you use the https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Using-a-private-server/_edit#docker-version[Docker] version instead
+Please keep in mind the Steam version is slow, has many bugs, contains a memory leak that will slow the server to a crawl after a few hours, and is hard to customize. It is highly recommended you use the Docker version instead
 
 1. Start Screeps
 2. Click Private Server
