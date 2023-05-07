@@ -12,4 +12,4 @@ With git downloaded, make a repository - I recommend doing so through github - a
 
 If you're invested and have some money to spare, you should try [Git Kraken](https://www.gitkraken.com) and it's child [Git Lense](https://www.gitkraken.com/gitlens) (which has a free version too), services that enhance development with git even further.
 
-Now that you've got git setup, we can begin development [using a Private Server]()
+Now that you've got git setup, we can begin development [using a Private Server](https://github.com/Screeps-Tutorials/Getting-Started/wiki/Using-a-Private-Server)
