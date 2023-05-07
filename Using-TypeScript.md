@@ -1,6 +1,6 @@
 ## Why TypeScript
 
-TypeScript is a strongly typed language that makes documentation, code security, debugging and error avoidance astronomically better. When [The International](https://github.com/The-International-Screeps-Bot) rewrote its second version using TypeScript instead over the initial JavaScript version, we found our code was structured better, had astronomically less errors, and the errors we did have were never silly little mistakes, allowing us to focus our energy on actually programming the bot. 
+TypeScript is a strongly typed language that makes documentation, code security, debugging and error avoidance astronomically better. When [The International](https://github.com/The-International-Screeps-Bot) rewrote its second version using TypeScript instead over the initial JavaScript version, we found our code was structured more resiliently to unforeseen issues, and had astronomically less errors, allowing us to focus our energy on actually programming the bot. 
 
 The [Screeps TypeScript Starter](https://github.com/screepers/screeps-typescript-starter) Also comes with a ton of awesome tools that make project management a trillion times easier. With rollup you can specify where you want your code sent to - to MMO, a private server, or a community one - all with one simple command. Additionally, your code project folder can be anywhere on your computer, making version control with git safer (sometimes the Screeps bot code folders reset, get corrupted, etc. when editing) and much easier. 
 
