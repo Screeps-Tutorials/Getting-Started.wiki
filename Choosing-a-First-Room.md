@@ -12,4 +12,4 @@ Lastly we need to place our spawn. Try to ensure all adjacent positions to be pl
 
 It's likely that you'll die from code bugs or murder the first time you spawn in. It's fine though; the main resource in this game is code, not rooms, energy, credits, etc., and code lasts forever. Your progression in this game is defined by what your bot can do, and given you put enough love, care, and code into it, you'll get the rooms, energy, boosts, structures and empire that you want.
 
-Next, head to [Development Tools]() to learn about awesome tools you can use to develop your bot better and faster
+Next, head to [Resources](https://github.com/Screeps-Tutorials/Getting-Started/wiki/Resources) to learn about awesome tools you can use to develop your bot better and faster
