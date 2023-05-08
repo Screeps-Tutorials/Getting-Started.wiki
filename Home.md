@@ -2,6 +2,8 @@
 
 Screeps World is an onion: it has layers, and lots of them. This guide is intended to unpeel the game's layers with care and information, allowing you to enjoy, understand and develop with the game as best as is possible.
 
+This guide is best for those who have some experience with programming (any language). It should work if you don't have any, but if you get stuck at any time, I recommend sticking with a more simple development setup.
+
 # The Very Beginning
 
 Immediately when you start the game you'll want to play the tutorial. Try every one, reading over the code and understanding what it does. If you're new to programming or JavaScript, I strongly recommend [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/javascript) as a resource for tutorials, syntax and language utilization. It's very thorough, especially compared to inadequate sources like W3Schools.
