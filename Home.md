@@ -2,7 +2,7 @@
 
 Screeps World is an onion: it has layers, and lots of them. This guide is intended to unpeel the game's layers with care and information, allowing you to enjoy, understand and develop with the game as best as is possible.
 
-This guide is best for those who have some experience with programming (any language). It should work if you don't have any, but if you get stuck at any time, I recommend sticking with a more simple development setup.
+This guide is best for those who have some experience with programming - in any language. It should work if you don't have any, but there is a lot to learn and implement, so if you get stuck at any time I recommend sticking with a more simple development setup.
 
 # The Very Beginning
 
