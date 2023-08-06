@@ -15,7 +15,7 @@ To enhance our testing, there are various things we can change about our private
 
 The Docker version provides much more control, less bugs, no memory leak and much faster speed than the Steam version. It is strongly suggested to use this instead.
 
-1. Go to [Screeps Launcher](https://github.com/screepers/screeps-launcher) and follow the readme instructions for setting up and running the server. There is also the wonderful [Performance Server](https://github.com/screepers/Screeps-Performance-Server) that has automated testing with milestones - although it isn't ideal for manual testing.
+1. Go to [Screeps Server](https://github.com/Jomik/screeps-server) and follow the readme instructions for setting up and running the server. There is also the wonderful [Performance Server](https://github.com/screepers/Screeps-Performance-Server) that has automated testing with milestones - although it isn't ideal for manual testing.
 2. When the server is running, open the top-left navigator and select "Change Password". Then enter your desired password. Alternatively, run `setPassword('Username', 'YourDesiredPassword')` in the server command line
 3. Open your credentials file in your bot's repo and set up the `pserver` section with your password and username
 4. You can now run `npm run push-pserver` from the bot repo directory
